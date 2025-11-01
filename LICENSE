@@ -1,0 +1,71 @@
+AWS CodeCost - Proprietary License (Free for Non-Commercial Use)
+
+Copyright (c) 2025 "Vamsi krishna, Sayimpu". All Rights Reserved.
+
+=============================================================================
+FREE LICENSE FOR NON-COMMERCIAL USE
+=============================================================================
+
+This software is provided free of charge for PERSONAL and NON-COMMERCIAL use only.
+
+You MAY:
+✓ Use the software for personal projects
+✓ Use the software for educational purposes
+✓ Use the software in non-profit organizations
+✓ Modify the software for personal use
+✓ Study the source code
+
+You MAY NOT:
+✗ Use this software for commercial purposes
+✗ Sell, rent, lease, or sublicense this software
+✗ Create derivative works for commercial distribution
+✗ Remove or modify copyright notices
+✗ Use the software in any paid product or service
+✗ Redistribute modified versions commercially
+
+=============================================================================
+COMMERCIAL LICENSE
+=============================================================================
+
+For COMMERCIAL use, you must obtain a separate commercial license.
+Contact: vamsisayimpu@gmail.com
+
+Commercial use includes:
+- Using the software in a for-profit company
+- Integrating into commercial products
+- Offering as a paid service
+- Using in consulting/contracting work
+
+=============================================================================
+PROPRIETARY COMPONENTS
+=============================================================================
+
+The following components contain proprietary algorithms and are NOT open source:
+- ML prediction models
+- Reinforcement learning algorithms
+- Code pattern analysis algorithms
+- Optimization techniques
+
+These components are trade secrets and protected by copyright law.
+
+=============================================================================
+DISCLAIMER
+=============================================================================
+
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+=============================================================================
+TRADEMARK NOTICE
+=============================================================================
+
+"AWS CodeCost" is a trademark of "Vamsi krishna, Sayimpu".
+This software is not affiliated with Amazon Web Services, Inc.
+
+For licensing inquiries: vamsisayimpu@gmail.com
+Last Updated: 2025
